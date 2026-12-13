@@ -40,7 +40,11 @@ Also see Proof-Of-Concept implementation in [nixpkgs/pull/482538](https://github
 
 [motivation]: #motivation
 
-- get rid of the package categories as directories (decided in RFC 140 and 146)
+- make package sets more discoverable by having a central place and common
+  directory structure for them
+  - this gets rid of the package categories as directories which has been
+    started by RFC 140 (`pkgs/by-name`) and is eventually supposed to be
+    replaced by `meta.categories` (RFC 146)
 - bring the benefits of by-name to package sets
   - merge bot maintainer merging
   - scaleability
